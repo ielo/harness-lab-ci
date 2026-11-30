@@ -1,2 +1,2 @@
 # harness-lab-ci
-Harness Lab CI
+Test Harness Lab CI
